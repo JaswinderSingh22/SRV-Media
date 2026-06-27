@@ -1,0 +1,704 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Discover Gurugram’s Top 30+ Schools at the Premier Schools Exhibition. Interact with school heads, compare curricula, and get on-spot admissions."
+    />
+    <title>Premier Schools Exhibition (PSE) LP</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-to-content">Skip to Main Content</a>
+
+    <header class="header" id="main-header">
+      <div class="container-fluid">
+        <div class="header__row">
+          <div class="header__logo">
+            <a href="index.html" aria-label="Premier Schools Exhibition Home">
+              <img
+                src="assets/images/premier-schools-exhibition-logo.webp"
+                alt="Premier Schools Exhibition Logo"
+              />
+            </a>
+          </div>
+          <div class="header__action">
+            <a href="#main-form" class="btn-register">
+              <span class="btn-register__icon" aria-hidden="true">
+                <img src="assets/images/white-register-arrow.webp" alt="" />
+              </span>
+              <span class="btn-register__text">Register Now</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-label="Introduction">
+        <div class="container-fluid">
+          <div class="hero__row">
+            <div class="hero__content">
+              <h1 class="hero__title">Discover Gurugram’s</h1>
+              <h2 class="hero__highlight">Top 30<span>+</span> Schools</h2>
+              <div class="hero__subtitle">All in One Place</div>
+              <div class="hero__pill">
+                <div class="pill-block">
+                  <span class="pill-title">Apparel House,</span>
+                  <span class="pill-subtitle">Sec 44, Gurugram</span>
+                </div>
+                <div class="pill-divider"></div>
+                <div class="pill-block">
+                  <span class="pill-title">2-3 August 2025</span>
+                  <span class="pill-subtitle">Sat-Sun | 10AM - 6PM</span>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="hero__visuals"
+              id="hero-gallery"
+              role="region"
+              aria-roledescription="carousel"
+              aria-label="Student activity gallery"
+            >
+              <div class="visual-col col-up">
+                <img
+                  src="assets/images/gallery/specs-girls-check-shirt.svg"
+                  class="visual-img"
+                  alt="Student in check shirt"
+                />
+                <img
+                  src="assets/images/gallery/school-girl-smiling.svg"
+                  class="visual-img"
+                  alt="Smiling school girl"
+                />
+                <img
+                  src="assets/images/gallery/girl-studing.svg"
+                  class="visual-img"
+                  alt="Girl studying in classroom"
+                />
+                <img
+                  src="assets/images/gallery/girl-running.svg"
+                  class="visual-img"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+              <div class="visual-col col-down">
+                <img
+                  src="assets/images/gallery/three-girls-walking.svg"
+                  class="visual-img"
+                  alt="Three girls walking on campus"
+                />
+                <img
+                  src="assets/images/gallery/girl-sitting.svg"
+                  class="visual-img"
+                  alt="Girl sitting outdoors"
+                />
+                <img
+                  src="assets/images/gallery/school-girl.svg"
+                  class="visual-img"
+                  alt="School girl portrait"
+                />
+                <img
+                  src="assets/images/gallery/boy-playing-cricket.svg"
+                  class="visual-img"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+              <div class="visual-col col-up">
+                <img
+                  src="assets/images/gallery/boy-playing-football.svg"
+                  class="visual-img"
+                  alt="Boy playing football"
+                />
+                <img
+                  src="assets/images/gallery/girl-playing-golf.svg"
+                  class="visual-img"
+                  alt="Girl playing golf"
+                />
+                <img
+                  src="assets/images/gallery/girl-with-cycle.svg"
+                  class="visual-img"
+                  alt="Girl with bicycle"
+                />
+                <img
+                  src="assets/images/gallery/student-with-microscope.svg"
+                  class="visual-img"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+              <div class="hero__controls">
+        <button
+          type="button"
+          id="slider-toggle"
+          class="btn-control"
+          aria-label="Pause gallery"
+          aria-pressed="false"
+          aria-controls="hero-gallery"
+        >
+          <span aria-hidden="true">II</span>
+        </button>
+    </div>
+            </div>
+
+            
+
+            <div class="hero__form-box" id="main-form">
+              <form action="#" method="POST">
+                <h3 class="form-title">Enquire Now</h3>
+                <div class="form-group">
+                  <label for="parentName" class="sr-only">Parent's Name</label>
+                  <input
+                    type="text"
+                    id="parentName"
+                    class="form-input"
+                    placeholder="Parent's Name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="phoneNumber" class="sr-only">Phone Number</label>
+                  <input
+                    type="tel"
+                    id="phoneNumber"
+                    class="form-input"
+                    placeholder="Phone number"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="grade" class="sr-only"
+                    >Which grade are you looking for?</label
+                  >
+                  <input
+                    type="text"
+                    id="grade"
+                    class="form-input form-garde-input"
+                    placeholder="Which grade are you looking for?"
+                    required
+                  />
+                </div>
+                <button type="submit" class="btn-submit">
+                  <span class="submit-icon">
+                    <img
+                      src="assets/images/white-register-arrow.webp"
+                      alt=""
+                      aria-hidden="true"
+                    />
+                  </span>
+                  <span class="submit-text">Submit</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="achievements" aria-label="Key Achievements">
+        <div class="container-fluid">
+          <div class="achievements__grid">
+            <div class="achievements__item">
+              <img
+                src="assets/images/trusted-by-1-million-parents-badge.webp"
+                alt="Trusted by 1 Million+ Parents"
+              />
+            </div>
+            <div class="achievements__item">
+              <img
+                src="assets/images/22-years-of-legacy-badge.webp"
+                alt="22+ Years of Legacy"
+              />
+            </div>
+            <div class="achievements__item">
+              <img
+                src="assets/images/500-participating-schools-badge.webp"
+                alt="500+ Participating Schools"
+              />
+            </div>
+            <div class="achievements__item">
+              <img
+                src="assets/images/17-cities-across-globe-badge.webp"
+                alt="Present in 17 Cities across the Globe"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="partners" aria-label="Participating Schools">
+        <div class="container-fluid">
+          <div class="partners__header">
+            <h2 class="partners__title">Participating Schools</h2>
+          </div>
+
+          <div
+            class="partners__scroll-container"
+            role="region"
+            aria-label="School Logos Row 1"
+          >
+            <div class="partners__track scroll-left">
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-gd-goenka-high-school.webp"
+                  alt="GD Goenka High School"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-orchids-international.webp"
+                  alt="Orchids International"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-hei-schools-gurugram.webp"
+                  alt="HEI Schools"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-the-beacon-school.webp"
+                  alt="The Beacon School"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-karmel-international.webp"
+                  alt="Karmel International"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-dpsg.webp"
+                  alt="DPSG"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-shree-swaminarayan-gurukul.webp"
+                  alt="Shree Swaminarayan Gurukul"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-gd-goenka-high-school.webp"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-orchids-international.webp"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-hei-schools-gurugram.webp"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-the-beacon-school.webp"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="partners__scroll-container"
+            role="region"
+            aria-label="School Logos Row 2"
+          >
+            <div class="partners__track scroll-right">
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-shree-swaminarayan-gurukul.webp"
+                  alt="Shree Swaminarayan Gurukul"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-karmel-international.webp"
+                  alt="Karmel International"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-the-beacon-school.webp"
+                  alt="The Beacon School"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-hei-schools-gurugram.webp"
+                  alt="HEI Schools"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-orchids-international.webp"
+                  alt="Orchids International"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-dpsg.webp"
+                  alt="DPSG"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-shree-swaminarayan-gurukul.webp"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-karmel-international.webp"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-the-beacon-school.webp"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+              <div class="partner-card">
+                <img
+                  src="assets/images/partners/partner-school-hei-schools-gurugram.webp"
+                  alt=""
+                  aria-hidden="true"
+                />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="categories" aria-label="School Categories">
+        <div class="container">
+          <div class="categories__header">
+            <h2 class="categories__title">
+              Choose the School That Fits You Best
+            </h2>
+          </div>
+
+          <div
+            class="categories__grid"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="School categories"
+          >
+            <div class="category-card" id="card-1">
+              <div class="card-img-wrapper">
+                <img
+                  src="assets/images/categories/preschools-early-learning.webp"
+                  alt="Toddlers in pre-school"
+                />
+              </div>
+              <div class="card-content">
+                <h3>Pre-Schools & Early Learning Centres</h3>
+                <p>
+                  Nurturing foundational skills for toddlers and pre-primary
+                  children.
+                </p>
+              </div>
+            </div>
+
+            <div class="category-card" id="card-2">
+              <div class="card-img-wrapper">
+                <img
+                  src="assets/images/categories/k12-cbse-day-schools.webp"
+                  alt="Students in K-12 school"
+                />
+              </div>
+              <div class="card-content">
+                <h3>K-12 CBSE Day Schools</h3>
+                <p>
+                  Reputed schools offering complete schooling from Kindergarten
+                  to Grade 12.
+                </p>
+              </div>
+            </div>
+
+            <div class="category-card" id="card-3">
+              <div class="card-img-wrapper">
+                <img
+                  src="assets/images/categories/heritage-new-age-schools.webp"
+                  alt="Modern school infrastructure"
+                />
+              </div>
+              <div class="card-content">
+                <h3>Heritage to New-Age Schools</h3>
+                <p>
+                  Time-tested schools to innovative pedagogy, tech enabled,
+                  future-ready schools.
+                </p>
+              </div>
+            </div>
+
+            <div class="category-card" id="card-4">
+              <div class="card-img-wrapper">
+                <img
+                  src="assets/images/categories/international-curriculum-schools.webp"
+                  alt="International school students"
+                />
+              </div>
+              <div class="card-content">
+                <h3>International Curriculum Schools</h3>
+                <p>
+                  Offering IB, Cambridge, Finnish and other global curricula.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <nav class="pagination-dots" aria-label="School category slides">
+            <a href="#card-1" class="dot" aria-label="Go to slide 1"></a>
+            <a href="#card-2" class="dot" aria-label="Go to slide 2"></a>
+            <a href="#card-3" class="dot" aria-label="Go to slide 3"></a>
+            <a href="#card-4" class="dot" aria-label="Go to slide 4"></a>
+          </nav>
+        </div>
+      </section>
+
+      <section class="appointment-cta" aria-label="Pre-Schedule Appointment">
+        <div class="container">
+          <div class="appointment__content">
+            <p class="appointment__sub">Exciting Opportunities for Parents!</p>
+            <h2 class="appointment__title">
+              Pre-schedule Your <br />
+              School Appointments
+            </h2>
+            <p class="appointment__rush">To Avoid Rush</p>
+            <a href="#main-form" class="btn-schedule">
+              <span class="btn-icon" aria-hidden="true">↗</span>
+              <span class="btn-text">PRE-SCHEDULE NOW</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="exhibition-highlights" aria-label="Exhibition Highlights">
+        <div class="container">
+          <h2 class="section-title text-center">
+            What Makes This Exhibition a Must-Visit
+          </h2>
+
+          <div
+            class="highlights-slider"
+            role="region"
+            aria-roledescription="carousel"
+            aria-label="Exhibition highlights"
+          >
+            <article class="highlight-card" id="hl-card-1">
+              <div class="icon-box">
+                <img src="assets/icons/icon-school-head.webp" alt="" />
+              </div>
+              <h3>Interact Directly with School Heads</h3>
+              <p>
+                Get answers straight from the experts and understand their
+                vision.
+              </p>
+            </article>
+
+            <article class="highlight-card" id="hl-card-2">
+              <div class="icon-box">
+                <img src="assets/icons/icon-compare-curriculum.webp" alt="" />
+              </div>
+              <h3>Compare Curriculum & Pedagogy</h3>
+              <p>
+                Understand the differences between CBSE, ICSE, IB, Cambridge, &
+                more.
+              </p>
+            </article>
+
+            <article class="highlight-card" id="hl-card-3">
+              <div class="icon-box">
+                <img src="assets/icons/icon-fee-offers.webp" alt="" />
+              </div>
+              <h3>Get Exclusive Fee Structures & Offers</h3>
+              <p>
+                Access transparent information and avail on-spot admission
+                offers.
+              </p>
+            </article>
+
+            <article class="highlight-card" id="hl-card-4">
+              <div class="icon-box">
+                <img src="assets/icons/icon-school-offerings.webp" alt="" />
+              </div>
+              <h3>Explore School Offerings</h3>
+              <p>
+                Preview infrastructure, co-curricular activities, and teaching
+                methodology.
+              </p>
+            </article>
+
+            <article class="highlight-card" id="hl-card-5">
+              <div class="icon-box">
+                <img
+                  src="assets/icons/icon-admissions-counseling.webp"
+                  alt=""
+                />
+              </div>
+              <h3>On-the-Spot Admissions</h3>
+              <p>
+                Save time with instant applications and expert counseling
+                guidance.
+              </p>
+            </article>
+          </div>
+
+          <div class="slider-indicators" role="tablist" aria-label="Highlight slides">
+            <a
+              href="#hl-card-1"
+              class="indicator"
+              aria-label="Go to highlight 1"
+            ></a>
+            <a
+              href="#hl-card-2"
+              class="indicator"
+              aria-label="Go to highlight 2"
+            ></a>
+            <a
+              href="#hl-card-3"
+              class="indicator"
+              aria-label="Go to highlight 3"
+            ></a>
+            <a
+              href="#hl-card-4"
+              class="indicator"
+              aria-label="Go to highlight 4"
+            ></a>
+            <a
+              href="#hl-card-5"
+              class="indicator"
+              aria-label="Go to highlight 5"
+            ></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div class="curve-separator" aria-hidden="true">
+      <svg
+        viewBox="0 0 1440 60"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="none"
+      >
+        <path d="M0 0H1440V10C1440 10 1080 60 720 60C360 60 0 10 0 10V0Z" />
+      </svg>
+    </div>
+
+    <footer class="main-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col logo-col">
+            <img
+              src="assets/images/premier-schools-exhibition-logo.webp"
+              alt="Premier Schools Exhibition"
+              class="footer-logo"
+            />
+          </div>
+
+          <div class="footer-col address-col">
+            <div class="footer-icon-box">
+              <img
+                src="assets/icons/icon-location.webp"
+                alt=""
+                aria-hidden="true"
+              />
+            </div>
+            <div class="footer-text">
+              <h4>Corporate Office:</h4>
+              <p>
+                Suite B-5, Ballygunge Park Tower, 67B Ballygunge Circular Road,
+                Kolkata - 700019
+              </p>
+            </div>
+          </div>
+
+          <div class="footer-col address-col">
+            <div class="footer-icon-box">
+              <img
+                src="assets/icons/icon-location.webp"
+                alt=""
+                aria-hidden="true"
+              />
+            </div>
+            <div class="footer-text">
+              <h4>Ahmedabad Office:</h4>
+              <p>
+                12/AA, Swastik Chambers, Near CU Shah College, Ashram Road,
+                Ahmedabad - 380009
+              </p>
+            </div>
+          </div>
+
+          <div class="footer-col contact-col">
+            <div class="footer-icon-box">
+              <img
+                src="assets/icons/icon-phone.webp"
+                alt=""
+                aria-hidden="true"
+              />
+            </div>
+            <div class="footer-text">
+              <h4>Call us on</h4>
+              <p class="phone-numbers">9674805912<br />9674585012</p>
+            </div>
+          </div>
+
+          <div class="footer-col social-col">
+            <h4>Follow us on</h4>
+            <div class="social-icons">
+              <a
+                href="#"
+                aria-label="Visit our Instagram page"
+                class="social-icon-box"
+              >
+                <img src="assets/icons/icon-instagram.webp" alt="Instagram" />
+              </a>
+              <a
+                href="#"
+                aria-label="Visit our Facebook page"
+                class="social-icon-box"
+              >
+                <img src="assets/icons/icon-facebook.webp" alt="Facebook" />
+              </a>
+              <a
+                href="#"
+                aria-label="Visit our YouTube channel"
+                class="social-icon-box"
+              >
+                <img src="assets/icons/icon-youtube.webp" alt="YouTube" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="copyright-bar">
+        <p>Copyright 2025 | All rights reserved. Premier Schools Exhibition</p>
+      </div>
+    </footer>
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
